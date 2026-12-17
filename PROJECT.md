@@ -46,7 +46,8 @@ Drag-and-drop: `chat.db` (plus `chat.db-wal`), `CallHistory.storedata`, and a co
 2. Loading screen
 3. Year overview (total texts, call minutes)
 4. Busiest day (calendar heatmap)
-5. Most texted
+5. Most texted (one-on-one chats only)
+   - 5b. Most texted group chats
 6. Most called
 7. Most FaceTimes
 8. Longest call

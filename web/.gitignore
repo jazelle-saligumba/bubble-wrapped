@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# copied from ../sample by scripts/copy-sample-stats.mjs
+/src/generated/

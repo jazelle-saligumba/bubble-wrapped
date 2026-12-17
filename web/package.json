@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "sample": "node scripts/copy-sample-stats.mjs",
+    "predev": "npm run sample",
+    "prebuild": "npm run sample"
   },
   "dependencies": {
     "framer-motion": "^15.0.3",

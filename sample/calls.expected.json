@@ -1,0 +1,143 @@
+{
+ "note": "Fake data. Uses names where the stats JSON uses ids. Ties are in name order.",
+ "handles": {
+  "+15550100001": "Pixel Pat",
+  "+15550100002": "Disco Dana",
+  "dana@example.com": "Disco Dana",
+  "+15550100003": "Captain Glitter",
+  "+15550100004": "Moss",
+  "+15550100005": "Cousin Beep",
+  "+15550100006": "Sir Naps",
+  "+15550100777": "Fake Pizza Palace"
+ },
+ "coverage": {
+  "from": "2026-09-05",
+  "to": "2026-12-16"
+ },
+ "rowsIncludingMissed": 170,
+ "calls": {
+  "count": 122,
+  "minutes": 1385
+ },
+ "mostCalled": [
+  {
+   "name": "Moss",
+   "outgoing": 12,
+   "incoming": 5,
+   "minutes": 153
+  },
+  {
+   "name": "Cousin Beep",
+   "outgoing": 8,
+   "incoming": 8,
+   "minutes": 101
+  },
+  {
+   "name": "Pixel Pat",
+   "outgoing": 5,
+   "incoming": 4,
+   "minutes": 54
+  },
+  {
+   "name": "+15550109999",
+   "outgoing": 0,
+   "incoming": 6,
+   "minutes": 51
+  },
+  {
+   "name": "Disco Dana",
+   "outgoing": 3,
+   "incoming": 2,
+   "minutes": 32
+  },
+  {
+   "name": "Captain Glitter",
+   "outgoing": 3,
+   "incoming": 1,
+   "minutes": 16
+  },
+  {
+   "name": "Sir Naps",
+   "outgoing": 0,
+   "incoming": 4,
+   "minutes": 2
+  },
+  {
+   "name": "Fake Pizza Palace",
+   "outgoing": 1,
+   "incoming": 1,
+   "minutes": 5
+  }
+ ],
+ "mostFaceTimed": [
+  {
+   "name": "Disco Dana",
+   "videoCalls": 21,
+   "audioCalls": 10,
+   "minutes": 629
+  },
+  {
+   "name": "Pixel Pat",
+   "videoCalls": 7,
+   "audioCalls": 2,
+   "minutes": 154
+  },
+  {
+   "name": "Moss",
+   "videoCalls": 0,
+   "audioCalls": 6,
+   "minutes": 84
+  },
+  {
+   "name": "Sir Naps",
+   "videoCalls": 0,
+   "audioCalls": 4,
+   "minutes": 57
+  },
+  {
+   "name": "Captain Glitter",
+   "videoCalls": 3,
+   "audioCalls": 0,
+   "minutes": 20
+  }
+ ],
+ "longestCall": {
+  "name": "Disco Dana",
+  "startedAt": "2026-10-24T21:12",
+  "seconds": 11642,
+  "kind": "facetimeVideo",
+  "outgoing": true
+ },
+ "firstCall": {
+  "name": "Moss",
+  "at": "2026-09-05T09:26",
+  "outgoing": false,
+  "kind": "phone"
+ },
+ "twoAmClub": {
+  "theyCall": [
+   {
+    "name": "Pixel Pat",
+    "count": 5
+   },
+   {
+    "name": "Disco Dana",
+    "count": 3
+   },
+   {
+    "name": "Sir Naps",
+    "count": 2
+   }
+  ],
+  "youCall": [
+   {
+    "name": "Disco Dana",
+    "count": 3
+   },
+   {
+    "name": "Pixel Pat",
+    "count": 1
+   }
+  ]
+ }
+}

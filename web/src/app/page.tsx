@@ -1,5 +1,6 @@
-import { PressStartScreen } from "@/components/PressStartScreen";
+import { BubbleWrappedApp } from "@/components/BubbleWrappedApp";
+import { sampleStats } from "@/generated/sampleStats";
 
 export default function Home() {
-  return <PressStartScreen />;
+  return <BubbleWrappedApp stats={sampleStats} />;
 }

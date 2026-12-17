@@ -12,3 +12,4 @@ anaconda_projects/
 anaconda_projects/
 *.ipynb
 .ipynb_checkpoints/
+__pycache__/

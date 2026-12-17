@@ -9,6 +9,9 @@
   --bubble-periwinkle: #b7c0ff;
   --bubble-mint: #c9ffe6;
   --bubble-ink: #241b45;
+  /* chat colors: blue = you, gray = them */
+  --bubble-you: #0a6cff;
+  --bubble-them: #8d8d9b;
 }
 
 @theme inline {
@@ -20,6 +23,8 @@
   --color-bubble-periwinkle: var(--bubble-periwinkle);
   --color-bubble-mint: var(--bubble-mint);
   --color-bubble-ink: var(--bubble-ink);
+  --color-bubble-you: var(--bubble-you);
+  --color-bubble-them: var(--bubble-them);
   --font-pixel: var(--font-press-start), ui-monospace, monospace;
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
 }
@@ -28,6 +33,10 @@ body {
   background: var(--bubble-periwinkle);
   color: var(--bubble-ink);
   font-family: var(--font-sans);
+}
+
+.font-pixel {
+  font-variant-ligatures: none;
 }
 
 .desktop-wallpaper {
@@ -82,12 +91,129 @@ body {
 }
 
 .chrome-button {
-  width: 1.15rem;
-  height: 1.15rem;
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
   border: 2px solid var(--bubble-ink);
-  box-shadow: inset 1px 1px 0 rgb(255 255 255 / 0.8);
+  border-radius: 3px;
+  font-size: 0.875rem;
+  font-weight: 900;
+  line-height: 1;
+  box-shadow:
+    inset 2px 2px 0 rgb(255 255 255 / 0.7),
+    inset -2px -2px 0 rgb(36 27 69 / 0.2);
 }
 
 .chrome-button:active {
   transform: translate(1px, 1px);
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid var(--bubble-pink);
+  outline-offset: 2px;
+}
+
+.soap-bubble {
+  border: 1px solid rgb(255 255 255 / 0.8);
+  background:
+    radial-gradient(circle at 30% 24%, rgb(255 255 255 / 0.95) 0 7%, transparent 15%),
+    radial-gradient(circle at 50% 50%, transparent 52%, rgb(255 79 163 / 0.28) 72%, rgb(62 236 216 / 0.45) 100%);
+}
+
+.chunky-title {
+  color: white;
+  -webkit-text-stroke: 8px var(--bubble-ink);
+  paint-order: stroke fill;
+  filter: drop-shadow(5px 5px 0 var(--bubble-pink));
+}
+
+.marquee-track {
+  animation: marquee 32s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+.loading-blocks {
+  background: repeating-linear-gradient(90deg, var(--bubble-pink) 0 14px, transparent 14px 18px);
+}
+
+.chat-bubble {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.75rem 1.1rem;
+  border-radius: 1.4rem;
+  font-size: 1.125rem;
+  line-height: 1.4;
+}
+
+.chat-bubble-you {
+  color: white;
+  background: var(--bubble-you);
+  border-bottom-right-radius: 0.3rem;
+}
+
+.chat-bubble-them {
+  background: #e6e6ee;
+  border-bottom-left-radius: 0.3rem;
+}
+
+.coverage-sticker {
+  padding: 0.35rem 0.75rem;
+  border: 2px solid var(--bubble-ink);
+  border-radius: 999px;
+  background: var(--bubble-butter);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  transform: rotate(1.5deg);
+}
+
+.player-bar {
+  border-top: 3px solid var(--bubble-ink);
+  background: linear-gradient(180deg, #f4f6ff, var(--bubble-periwinkle));
+}
+
+.player-button {
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--bubble-ink);
+  border-radius: 999px;
+  background: linear-gradient(180deg, white 0%, #cfe9ff 48%, var(--bubble-sky) 52%, #b8f5ee 100%);
+  box-shadow: 2px 2px 0 var(--bubble-ink);
+}
+
+.player-button-main {
+  background: linear-gradient(180deg, #f3ffd2 0%, #dcff8a 48%, var(--bubble-lime) 52%, #e6ffab 100%);
+}
+
+.player-button:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.player-button:disabled {
+  opacity: 0.4;
 }

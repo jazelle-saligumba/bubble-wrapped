@@ -1,0 +1,249 @@
+{
+ "note": "Fake data. Covers 2026 only. Uses names where the stats JSON uses ids.",
+ "handles": {
+  "+15550100001": "Pixel Pat",
+  "+15550100002": "Disco Dana",
+  "dana@example.com": "Disco Dana",
+  "+15550100003": "Captain Glitter",
+  "+15550100004": "Moss",
+  "+15550100005": "Cousin Beep",
+  "+15550100006": "Sir Naps"
+ },
+ "totals": {
+  "total": 6234,
+  "sent": 2223,
+  "received": 4011,
+  "blue": 5282,
+  "green": 952
+ },
+ "busiestDay": {
+  "date": "2026-08-14",
+  "count": 160
+ },
+ "daysWithTexts": 305,
+ "mostTexted": [
+  {
+   "name": "Pixel Pat",
+   "sent": 543,
+   "received": 546
+  },
+  {
+   "name": "Disco Dana",
+   "sent": 416,
+   "received": 422
+  },
+  {
+   "name": "Moss",
+   "sent": 201,
+   "received": 192
+  },
+  {
+   "name": "Captain Glitter",
+   "sent": 78,
+   "received": 77
+  },
+  {
+   "name": "Sir Naps",
+   "sent": 49,
+   "received": 62
+  },
+  {
+   "name": "Cousin Beep",
+   "sent": 53,
+   "received": 54
+  },
+  {
+   "name": "729725",
+   "sent": 0,
+   "received": 12
+  }
+ ],
+ "mostTextedGroups": [
+  {
+   "name": "Snack Council",
+   "sent": 392,
+   "received": 1585
+  },
+  {
+   "name": "Karaoke Emergency",
+   "sent": 305,
+   "received": 685
+  },
+  {
+   "name": "",
+   "sent": 186,
+   "received": 376
+  }
+ ],
+ "longestThread": {
+  "name": "Disco Dana",
+  "texts": 157,
+  "startedAt": "2026-08-14T18:30",
+  "endedAt": "2026-08-14T21:35"
+ },
+ "firstText": {
+  "name": "Disco Dana",
+  "at": "2026-01-01T00:00",
+  "outgoing": false
+ },
+ "twoAmClub": {
+  "theyText": [
+   {
+    "name": "Pixel Pat",
+    "count": 41
+   },
+   {
+    "name": "Disco Dana",
+    "count": 15
+   },
+   {
+    "name": "Sir Naps",
+    "count": 2
+   }
+  ],
+  "youText": [
+   {
+    "name": "Pixel Pat",
+    "count": 45
+   },
+   {
+    "name": "Disco Dana",
+    "count": 15
+   }
+  ]
+ },
+ "medianReplySeconds": {
+  "Pixel Pat": 58,
+  "Disco Dana": 41,
+  "Captain Glitter": 1140,
+  "Moss": 205,
+  "Cousin Beep": 2400,
+  "Sir Naps": 10800
+ },
+ "longestStreak": {
+  "name": "Pixel Pat",
+  "days": 40,
+  "from": "2026-06-01",
+  "to": "2026-07-10"
+ },
+ "tiktokSenders": [
+  {
+   "name": "me",
+   "count": 105
+  },
+  {
+   "name": "Disco Dana",
+   "count": 45
+  },
+  {
+   "name": "Moss",
+   "count": 42
+  },
+  {
+   "name": "Pixel Pat",
+   "count": 37
+  },
+  {
+   "name": "Captain Glitter",
+   "count": 21
+  },
+  {
+   "name": "Sir Naps",
+   "count": 19
+  },
+  {
+   "name": "Cousin Beep",
+   "count": 7
+  }
+ ],
+ "funnyByGroup": [
+  {
+   "group": "Snack Council",
+   "people": [
+    {
+     "name": "Sir Naps",
+     "texts": 446,
+     "funnyReactions": 113,
+     "laughReplies": 51
+    },
+    {
+     "name": "me",
+     "texts": 392,
+     "funnyReactions": 93,
+     "laughReplies": 63
+    },
+    {
+     "name": "Moss",
+     "texts": 391,
+     "funnyReactions": 87,
+     "laughReplies": 45
+    },
+    {
+     "name": "Pixel Pat",
+     "texts": 383,
+     "funnyReactions": 76,
+     "laughReplies": 58
+    },
+    {
+     "name": "Disco Dana",
+     "texts": 365,
+     "funnyReactions": 69,
+     "laughReplies": 44
+    }
+   ]
+  },
+  {
+   "group": "Karaoke Emergency",
+   "people": [
+    {
+     "name": "Captain Glitter",
+     "texts": 370,
+     "funnyReactions": 39,
+     "laughReplies": 42
+    },
+    {
+     "name": "Disco Dana",
+     "texts": 315,
+     "funnyReactions": 37,
+     "laughReplies": 38
+    },
+    {
+     "name": "me",
+     "texts": 305,
+     "funnyReactions": 28,
+     "laughReplies": 41
+    }
+   ]
+  },
+  {
+   "group": "",
+   "people": [
+    {
+     "name": "me",
+     "texts": 186,
+     "funnyReactions": 30,
+     "laughReplies": 28
+    },
+    {
+     "name": "Moss",
+     "texts": 183,
+     "funnyReactions": 22,
+     "laughReplies": 35
+    },
+    {
+     "name": "Cousin Beep",
+     "texts": 193,
+     "funnyReactions": 22,
+     "laughReplies": 18
+    }
+   ]
+  }
+ ],
+ "funniestMessage": {
+  "text": "update: the raccoon has accepted the job offer",
+  "name": "Moss",
+  "group": "Snack Council",
+  "sentAt": "2026-07-18T22:47",
+  "funnyReactions": 4
+ }
+}

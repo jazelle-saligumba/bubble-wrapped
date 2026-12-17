@@ -1,0 +1,2076 @@
+{
+ "schemaVersion": 1,
+ "isSample": true,
+ "coverage": {
+  "texts": {
+   "from": "2026-01-01",
+   "to": "2026-12-16"
+  },
+  "calls": {
+   "from": "2026-09-05",
+   "to": "2026-12-16"
+  }
+ },
+ "rules": {
+  "nightStartHour": 1,
+  "nightEndHour": 4,
+  "threadMaxGapMinutes": 60,
+  "minRepliesForReplyTime": 20,
+  "minTextsForFunnyRatio": 200,
+  "funnyReactionWeight": 1.0,
+  "laughReplyWeight": 1.0
+ },
+ "people": [
+  {
+   "id": "p1",
+   "name": "Pixel Pat"
+  },
+  {
+   "id": "p2",
+   "name": "Disco Dana"
+  },
+  {
+   "id": "p3",
+   "name": "Captain Glitter"
+  },
+  {
+   "id": "p4",
+   "name": "Moss"
+  },
+  {
+   "id": "p5",
+   "name": "Cousin Beep"
+  },
+  {
+   "id": "p6",
+   "name": "Juniper Zap"
+  },
+  {
+   "id": "p7",
+   "name": "Waffles"
+  },
+  {
+   "id": "p8",
+   "name": "Sir Naps"
+  },
+  {
+   "id": "p9",
+   "name": "Auntie Byte"
+  },
+  {
+   "id": "p10",
+   "name": "Lucky Lou"
+  }
+ ],
+ "groups": [
+  {
+   "id": "g1",
+   "name": "Snack Council",
+   "memberCount": 5
+  },
+  {
+   "id": "g2",
+   "name": "Karaoke Emergency",
+   "memberCount": 4
+  },
+  {
+   "id": "g3",
+   "name": "The Beep Family",
+   "memberCount": 3
+  },
+  {
+   "id": "g4",
+   "name": "Trip That Never Happens",
+   "memberCount": 5
+  }
+ ],
+ "yearOverview": {
+  "texts": {
+   "total": 33634,
+   "sent": 12153,
+   "received": 21481,
+   "blue": 29598,
+   "green": 4036
+  },
+  "calls": {
+   "count": 214,
+   "minutes": 3187
+  }
+ },
+ "dailyTexts": [
+  {
+   "date": "2026-01-01",
+   "count": 30
+  },
+  {
+   "date": "2026-01-02",
+   "count": 107
+  },
+  {
+   "date": "2026-01-03",
+   "count": 39
+  },
+  {
+   "date": "2026-01-04",
+   "count": 126
+  },
+  {
+   "date": "2026-01-05",
+   "count": 133
+  },
+  {
+   "date": "2026-01-06",
+   "count": 117
+  },
+  {
+   "date": "2026-01-07",
+   "count": 122
+  },
+  {
+   "date": "2026-01-08",
+   "count": 44
+  },
+  {
+   "date": "2026-01-09",
+   "count": 41
+  },
+  {
+   "date": "2026-01-10",
+   "count": 95
+  },
+  {
+   "date": "2026-01-11",
+   "count": 148
+  },
+  {
+   "date": "2026-01-12",
+   "count": 41
+  },
+  {
+   "date": "2026-01-13",
+   "count": 141
+  },
+  {
+   "date": "2026-01-14",
+   "count": 76
+  },
+  {
+   "date": "2026-01-15",
+   "count": 55
+  },
+  {
+   "date": "2026-01-16",
+   "count": 70
+  },
+  {
+   "date": "2026-01-17",
+   "count": 252
+  },
+  {
+   "date": "2026-01-18",
+   "count": 120
+  },
+  {
+   "date": "2026-01-19",
+   "count": 112
+  },
+  {
+   "date": "2026-01-20",
+   "count": 65
+  },
+  {
+   "date": "2026-01-21",
+   "count": 87
+  },
+  {
+   "date": "2026-01-22",
+   "count": 30
+  },
+  {
+   "date": "2026-01-23",
+   "count": 171
+  },
+  {
+   "date": "2026-01-24",
+   "count": 103
+  },
+  {
+   "date": "2026-01-25",
+   "count": 65
+  },
+  {
+   "date": "2026-01-26",
+   "count": 77
+  },
+  {
+   "date": "2026-01-27",
+   "count": 43
+  },
+  {
+   "date": "2026-01-28",
+   "count": 19
+  },
+  {
+   "date": "2026-01-29",
+   "count": 93
+  },
+  {
+   "date": "2026-01-30",
+   "count": 101
+  },
+  {
+   "date": "2026-01-31",
+   "count": 262
+  },
+  {
+   "date": "2026-02-01",
+   "count": 97
+  },
+  {
+   "date": "2026-02-02",
+   "count": 237
+  },
+  {
+   "date": "2026-02-03",
+   "count": 81
+  },
+  {
+   "date": "2026-02-04",
+   "count": 102
+  },
+  {
+   "date": "2026-02-05",
+   "count": 139
+  },
+  {
+   "date": "2026-02-06",
+   "count": 101
+  },
+  {
+   "date": "2026-02-07",
+   "count": 93
+  },
+  {
+   "date": "2026-02-08",
+   "count": 67
+  },
+  {
+   "date": "2026-02-09",
+   "count": 100
+  },
+  {
+   "date": "2026-02-10",
+   "count": 69
+  },
+  {
+   "date": "2026-02-11",
+   "count": 73
+  },
+  {
+   "date": "2026-02-12",
+   "count": 46
+  },
+  {
+   "date": "2026-02-13",
+   "count": 107
+  },
+  {
+   "date": "2026-02-14",
+   "count": 199
+  },
+  {
+   "date": "2026-02-15",
+   "count": 291
+  },
+  {
+   "date": "2026-02-16",
+   "count": 53
+  },
+  {
+   "date": "2026-02-17",
+   "count": 27
+  },
+  {
+   "date": "2026-02-18",
+   "count": 133
+  },
+  {
+   "date": "2026-02-19",
+   "count": 68
+  },
+  {
+   "date": "2026-02-20",
+   "count": 101
+  },
+  {
+   "date": "2026-02-21",
+   "count": 66
+  },
+  {
+   "date": "2026-02-22",
+   "count": 38
+  },
+  {
+   "date": "2026-02-23",
+   "count": 63
+  },
+  {
+   "date": "2026-02-24",
+   "count": 86
+  },
+  {
+   "date": "2026-02-25",
+   "count": 25
+  },
+  {
+   "date": "2026-02-26",
+   "count": 45
+  },
+  {
+   "date": "2026-02-27",
+   "count": 172
+  },
+  {
+   "date": "2026-02-28",
+   "count": 143
+  },
+  {
+   "date": "2026-03-01",
+   "count": 49
+  },
+  {
+   "date": "2026-03-02",
+   "count": 87
+  },
+  {
+   "date": "2026-03-03",
+   "count": 114
+  },
+  {
+   "date": "2026-03-04",
+   "count": 42
+  },
+  {
+   "date": "2026-03-05",
+   "count": 75
+  },
+  {
+   "date": "2026-03-06",
+   "count": 143
+  },
+  {
+   "date": "2026-03-07",
+   "count": 186
+  },
+  {
+   "date": "2026-03-08",
+   "count": 72
+  },
+  {
+   "date": "2026-03-09",
+   "count": 142
+  },
+  {
+   "date": "2026-03-10",
+   "count": 28
+  },
+  {
+   "date": "2026-03-11",
+   "count": 20
+  },
+  {
+   "date": "2026-03-12",
+   "count": 57
+  },
+  {
+   "date": "2026-03-13",
+   "count": 20
+  },
+  {
+   "date": "2026-03-14",
+   "count": 76
+  },
+  {
+   "date": "2026-03-15",
+   "count": 75
+  },
+  {
+   "date": "2026-03-16",
+   "count": 77
+  },
+  {
+   "date": "2026-03-17",
+   "count": 55
+  },
+  {
+   "date": "2026-03-18",
+   "count": 104
+  },
+  {
+   "date": "2026-03-19",
+   "count": 62
+  },
+  {
+   "date": "2026-03-20",
+   "count": 113
+  },
+  {
+   "date": "2026-03-21",
+   "count": 96
+  },
+  {
+   "date": "2026-03-22",
+   "count": 54
+  },
+  {
+   "date": "2026-03-23",
+   "count": 79
+  },
+  {
+   "date": "2026-03-24",
+   "count": 77
+  },
+  {
+   "date": "2026-03-25",
+   "count": 35
+  },
+  {
+   "date": "2026-03-26",
+   "count": 61
+  },
+  {
+   "date": "2026-03-27",
+   "count": 89
+  },
+  {
+   "date": "2026-03-28",
+   "count": 72
+  },
+  {
+   "date": "2026-03-29",
+   "count": 66
+  },
+  {
+   "date": "2026-03-30",
+   "count": 132
+  },
+  {
+   "date": "2026-03-31",
+   "count": 70
+  },
+  {
+   "date": "2026-04-01",
+   "count": 72
+  },
+  {
+   "date": "2026-04-02",
+   "count": 138
+  },
+  {
+   "date": "2026-04-03",
+   "count": 204
+  },
+  {
+   "date": "2026-04-04",
+   "count": 61
+  },
+  {
+   "date": "2026-04-05",
+   "count": 254
+  },
+  {
+   "date": "2026-04-06",
+   "count": 63
+  },
+  {
+   "date": "2026-04-07",
+   "count": 162
+  },
+  {
+   "date": "2026-04-08",
+   "count": 35
+  },
+  {
+   "date": "2026-04-09",
+   "count": 85
+  },
+  {
+   "date": "2026-04-10",
+   "count": 41
+  },
+  {
+   "date": "2026-04-11",
+   "count": 116
+  },
+  {
+   "date": "2026-04-12",
+   "count": 58
+  },
+  {
+   "date": "2026-04-13",
+   "count": 47
+  },
+  {
+   "date": "2026-04-14",
+   "count": 28
+  },
+  {
+   "date": "2026-04-15",
+   "count": 106
+  },
+  {
+   "date": "2026-04-16",
+   "count": 115
+  },
+  {
+   "date": "2026-04-17",
+   "count": 133
+  },
+  {
+   "date": "2026-04-18",
+   "count": 68
+  },
+  {
+   "date": "2026-04-19",
+   "count": 70
+  },
+  {
+   "date": "2026-04-20",
+   "count": 47
+  },
+  {
+   "date": "2026-04-21",
+   "count": 63
+  },
+  {
+   "date": "2026-04-22",
+   "count": 130
+  },
+  {
+   "date": "2026-04-23",
+   "count": 106
+  },
+  {
+   "date": "2026-04-24",
+   "count": 184
+  },
+  {
+   "date": "2026-04-25",
+   "count": 139
+  },
+  {
+   "date": "2026-04-26",
+   "count": 58
+  },
+  {
+   "date": "2026-04-27",
+   "count": 106
+  },
+  {
+   "date": "2026-04-28",
+   "count": 105
+  },
+  {
+   "date": "2026-04-29",
+   "count": 61
+  },
+  {
+   "date": "2026-04-30",
+   "count": 57
+  },
+  {
+   "date": "2026-05-01",
+   "count": 93
+  },
+  {
+   "date": "2026-05-02",
+   "count": 151
+  },
+  {
+   "date": "2026-05-03",
+   "count": 43
+  },
+  {
+   "date": "2026-05-04",
+   "count": 53
+  },
+  {
+   "date": "2026-05-05",
+   "count": 80
+  },
+  {
+   "date": "2026-05-06",
+   "count": 83
+  },
+  {
+   "date": "2026-05-07",
+   "count": 29
+  },
+  {
+   "date": "2026-05-08",
+   "count": 42
+  },
+  {
+   "date": "2026-05-09",
+   "count": 80
+  },
+  {
+   "date": "2026-05-10",
+   "count": 120
+  },
+  {
+   "date": "2026-05-11",
+   "count": 60
+  },
+  {
+   "date": "2026-05-12",
+   "count": 65
+  },
+  {
+   "date": "2026-05-13",
+   "count": 31
+  },
+  {
+   "date": "2026-05-14",
+   "count": 101
+  },
+  {
+   "date": "2026-05-15",
+   "count": 148
+  },
+  {
+   "date": "2026-05-16",
+   "count": 65
+  },
+  {
+   "date": "2026-05-17",
+   "count": 19
+  },
+  {
+   "date": "2026-05-18",
+   "count": 72
+  },
+  {
+   "date": "2026-05-19",
+   "count": 52
+  },
+  {
+   "date": "2026-05-20",
+   "count": 88
+  },
+  {
+   "date": "2026-05-21",
+   "count": 82
+  },
+  {
+   "date": "2026-05-22",
+   "count": 66
+  },
+  {
+   "date": "2026-05-23",
+   "count": 173
+  },
+  {
+   "date": "2026-05-24",
+   "count": 238
+  },
+  {
+   "date": "2026-05-25",
+   "count": 43
+  },
+  {
+   "date": "2026-05-26",
+   "count": 56
+  },
+  {
+   "date": "2026-05-27",
+   "count": 57
+  },
+  {
+   "date": "2026-05-28",
+   "count": 81
+  },
+  {
+   "date": "2026-05-29",
+   "count": 189
+  },
+  {
+   "date": "2026-05-30",
+   "count": 54
+  },
+  {
+   "date": "2026-05-31",
+   "count": 48
+  },
+  {
+   "date": "2026-06-01",
+   "count": 201
+  },
+  {
+   "date": "2026-06-02",
+   "count": 178
+  },
+  {
+   "date": "2026-06-03",
+   "count": 33
+  },
+  {
+   "date": "2026-06-04",
+   "count": 152
+  },
+  {
+   "date": "2026-06-05",
+   "count": 217
+  },
+  {
+   "date": "2026-06-06",
+   "count": 23
+  },
+  {
+   "date": "2026-06-07",
+   "count": 295
+  },
+  {
+   "date": "2026-06-08",
+   "count": 111
+  },
+  {
+   "date": "2026-06-09",
+   "count": 78
+  },
+  {
+   "date": "2026-06-10",
+   "count": 100
+  },
+  {
+   "date": "2026-06-11",
+   "count": 46
+  },
+  {
+   "date": "2026-06-12",
+   "count": 47
+  },
+  {
+   "date": "2026-06-13",
+   "count": 100
+  },
+  {
+   "date": "2026-06-14",
+   "count": 33
+  },
+  {
+   "date": "2026-06-15",
+   "count": 65
+  },
+  {
+   "date": "2026-06-16",
+   "count": 74
+  },
+  {
+   "date": "2026-06-17",
+   "count": 50
+  },
+  {
+   "date": "2026-06-18",
+   "count": 12
+  },
+  {
+   "date": "2026-06-19",
+   "count": 131
+  },
+  {
+   "date": "2026-06-20",
+   "count": 262
+  },
+  {
+   "date": "2026-06-21",
+   "count": 67
+  },
+  {
+   "date": "2026-06-22",
+   "count": 49
+  },
+  {
+   "date": "2026-06-23",
+   "count": 47
+  },
+  {
+   "date": "2026-06-24",
+   "count": 100
+  },
+  {
+   "date": "2026-06-25",
+   "count": 77
+  },
+  {
+   "date": "2026-06-26",
+   "count": 76
+  },
+  {
+   "date": "2026-06-27",
+   "count": 166
+  },
+  {
+   "date": "2026-06-28",
+   "count": 324
+  },
+  {
+   "date": "2026-06-29",
+   "count": 78
+  },
+  {
+   "date": "2026-06-30",
+   "count": 127
+  },
+  {
+   "date": "2026-07-01",
+   "count": 100
+  },
+  {
+   "date": "2026-07-02",
+   "count": 137
+  },
+  {
+   "date": "2026-07-03",
+   "count": 159
+  },
+  {
+   "date": "2026-07-04",
+   "count": 135
+  },
+  {
+   "date": "2026-07-05",
+   "count": 224
+  },
+  {
+   "date": "2026-07-06",
+   "count": 70
+  },
+  {
+   "date": "2026-07-07",
+   "count": 71
+  },
+  {
+   "date": "2026-07-08",
+   "count": 150
+  },
+  {
+   "date": "2026-07-09",
+   "count": 81
+  },
+  {
+   "date": "2026-07-10",
+   "count": 194
+  },
+  {
+   "date": "2026-07-11",
+   "count": 245
+  },
+  {
+   "date": "2026-07-12",
+   "count": 256
+  },
+  {
+   "date": "2026-07-13",
+   "count": 45
+  },
+  {
+   "date": "2026-07-14",
+   "count": 130
+  },
+  {
+   "date": "2026-07-15",
+   "count": 62
+  },
+  {
+   "date": "2026-07-16",
+   "count": 69
+  },
+  {
+   "date": "2026-07-17",
+   "count": 123
+  },
+  {
+   "date": "2026-07-18",
+   "count": 612
+  },
+  {
+   "date": "2026-07-19",
+   "count": 56
+  },
+  {
+   "date": "2026-07-20",
+   "count": 90
+  },
+  {
+   "date": "2026-07-21",
+   "count": 17
+  },
+  {
+   "date": "2026-07-22",
+   "count": 134
+  },
+  {
+   "date": "2026-07-23",
+   "count": 136
+  },
+  {
+   "date": "2026-07-24",
+   "count": 381
+  },
+  {
+   "date": "2026-07-25",
+   "count": 148
+  },
+  {
+   "date": "2026-07-26",
+   "count": 103
+  },
+  {
+   "date": "2026-07-27",
+   "count": 12
+  },
+  {
+   "date": "2026-07-28",
+   "count": 59
+  },
+  {
+   "date": "2026-07-29",
+   "count": 127
+  },
+  {
+   "date": "2026-07-30",
+   "count": 170
+  },
+  {
+   "date": "2026-07-31",
+   "count": 31
+  },
+  {
+   "date": "2026-08-01",
+   "count": 56
+  },
+  {
+   "date": "2026-08-02",
+   "count": 75
+  },
+  {
+   "date": "2026-08-03",
+   "count": 63
+  },
+  {
+   "date": "2026-08-04",
+   "count": 32
+  },
+  {
+   "date": "2026-08-05",
+   "count": 104
+  },
+  {
+   "date": "2026-08-06",
+   "count": 35
+  },
+  {
+   "date": "2026-08-07",
+   "count": 77
+  },
+  {
+   "date": "2026-08-08",
+   "count": 165
+  },
+  {
+   "date": "2026-08-09",
+   "count": 95
+  },
+  {
+   "date": "2026-08-10",
+   "count": 146
+  },
+  {
+   "date": "2026-08-11",
+   "count": 108
+  },
+  {
+   "date": "2026-08-12",
+   "count": 62
+  },
+  {
+   "date": "2026-08-13",
+   "count": 50
+  },
+  {
+   "date": "2026-08-14",
+   "count": 101
+  },
+  {
+   "date": "2026-08-15",
+   "count": 165
+  },
+  {
+   "date": "2026-08-16",
+   "count": 337
+  },
+  {
+   "date": "2026-08-17",
+   "count": 22
+  },
+  {
+   "date": "2026-08-18",
+   "count": 17
+  },
+  {
+   "date": "2026-08-19",
+   "count": 60
+  },
+  {
+   "date": "2026-08-20",
+   "count": 52
+  },
+  {
+   "date": "2026-08-21",
+   "count": 288
+  },
+  {
+   "date": "2026-08-22",
+   "count": 77
+  },
+  {
+   "date": "2026-08-23",
+   "count": 116
+  },
+  {
+   "date": "2026-08-24",
+   "count": 149
+  },
+  {
+   "date": "2026-08-25",
+   "count": 137
+  },
+  {
+   "date": "2026-08-26",
+   "count": 66
+  },
+  {
+   "date": "2026-08-27",
+   "count": 34
+  },
+  {
+   "date": "2026-08-28",
+   "count": 142
+  },
+  {
+   "date": "2026-08-29",
+   "count": 97
+  },
+  {
+   "date": "2026-08-30",
+   "count": 69
+  },
+  {
+   "date": "2026-08-31",
+   "count": 60
+  },
+  {
+   "date": "2026-09-01",
+   "count": 176
+  },
+  {
+   "date": "2026-09-02",
+   "count": 60
+  },
+  {
+   "date": "2026-09-03",
+   "count": 91
+  },
+  {
+   "date": "2026-09-04",
+   "count": 98
+  },
+  {
+   "date": "2026-09-05",
+   "count": 106
+  },
+  {
+   "date": "2026-09-06",
+   "count": 107
+  },
+  {
+   "date": "2026-09-07",
+   "count": 48
+  },
+  {
+   "date": "2026-09-08",
+   "count": 73
+  },
+  {
+   "date": "2026-09-09",
+   "count": 92
+  },
+  {
+   "date": "2026-09-10",
+   "count": 34
+  },
+  {
+   "date": "2026-09-11",
+   "count": 45
+  },
+  {
+   "date": "2026-09-12",
+   "count": 140
+  },
+  {
+   "date": "2026-09-13",
+   "count": 189
+  },
+  {
+   "date": "2026-09-14",
+   "count": 37
+  },
+  {
+   "date": "2026-09-15",
+   "count": 80
+  },
+  {
+   "date": "2026-09-16",
+   "count": 69
+  },
+  {
+   "date": "2026-09-17",
+   "count": 20
+  },
+  {
+   "date": "2026-09-18",
+   "count": 48
+  },
+  {
+   "date": "2026-09-19",
+   "count": 103
+  },
+  {
+   "date": "2026-09-20",
+   "count": 21
+  },
+  {
+   "date": "2026-09-21",
+   "count": 58
+  },
+  {
+   "date": "2026-09-22",
+   "count": 70
+  },
+  {
+   "date": "2026-09-23",
+   "count": 35
+  },
+  {
+   "date": "2026-09-24",
+   "count": 87
+  },
+  {
+   "date": "2026-09-25",
+   "count": 174
+  },
+  {
+   "date": "2026-09-26",
+   "count": 55
+  },
+  {
+   "date": "2026-09-27",
+   "count": 91
+  },
+  {
+   "date": "2026-09-28",
+   "count": 43
+  },
+  {
+   "date": "2026-09-29",
+   "count": 41
+  },
+  {
+   "date": "2026-09-30",
+   "count": 65
+  },
+  {
+   "date": "2026-10-01",
+   "count": 110
+  },
+  {
+   "date": "2026-10-02",
+   "count": 133
+  },
+  {
+   "date": "2026-10-03",
+   "count": 37
+  },
+  {
+   "date": "2026-10-04",
+   "count": 167
+  },
+  {
+   "date": "2026-10-05",
+   "count": 24
+  },
+  {
+   "date": "2026-10-06",
+   "count": 93
+  },
+  {
+   "date": "2026-10-07",
+   "count": 37
+  },
+  {
+   "date": "2026-10-08",
+   "count": 39
+  },
+  {
+   "date": "2026-10-09",
+   "count": 301
+  },
+  {
+   "date": "2026-10-10",
+   "count": 69
+  },
+  {
+   "date": "2026-10-11",
+   "count": 13
+  },
+  {
+   "date": "2026-10-12",
+   "count": 188
+  },
+  {
+   "date": "2026-10-13",
+   "count": 73
+  },
+  {
+   "date": "2026-10-14",
+   "count": 136
+  },
+  {
+   "date": "2026-10-15",
+   "count": 91
+  },
+  {
+   "date": "2026-10-16",
+   "count": 75
+  },
+  {
+   "date": "2026-10-17",
+   "count": 147
+  },
+  {
+   "date": "2026-10-18",
+   "count": 78
+  },
+  {
+   "date": "2026-10-19",
+   "count": 78
+  },
+  {
+   "date": "2026-10-20",
+   "count": 27
+  },
+  {
+   "date": "2026-10-21",
+   "count": 17
+  },
+  {
+   "date": "2026-10-22",
+   "count": 23
+  },
+  {
+   "date": "2026-10-23",
+   "count": 117
+  },
+  {
+   "date": "2026-10-24",
+   "count": 137
+  },
+  {
+   "date": "2026-10-25",
+   "count": 97
+  },
+  {
+   "date": "2026-10-26",
+   "count": 13
+  },
+  {
+   "date": "2026-10-27",
+   "count": 32
+  },
+  {
+   "date": "2026-10-28",
+   "count": 26
+  },
+  {
+   "date": "2026-10-29",
+   "count": 46
+  },
+  {
+   "date": "2026-10-30",
+   "count": 126
+  },
+  {
+   "date": "2026-10-31",
+   "count": 159
+  },
+  {
+   "date": "2026-11-01",
+   "count": 99
+  },
+  {
+   "date": "2026-11-02",
+   "count": 197
+  },
+  {
+   "date": "2026-11-03",
+   "count": 62
+  },
+  {
+   "date": "2026-11-04",
+   "count": 162
+  },
+  {
+   "date": "2026-11-05",
+   "count": 73
+  },
+  {
+   "date": "2026-11-06",
+   "count": 94
+  },
+  {
+   "date": "2026-11-07",
+   "count": 123
+  },
+  {
+   "date": "2026-11-08",
+   "count": 101
+  },
+  {
+   "date": "2026-11-09",
+   "count": 16
+  },
+  {
+   "date": "2026-11-10",
+   "count": 33
+  },
+  {
+   "date": "2026-11-11",
+   "count": 77
+  },
+  {
+   "date": "2026-11-12",
+   "count": 66
+  },
+  {
+   "date": "2026-11-13",
+   "count": 20
+  },
+  {
+   "date": "2026-11-14",
+   "count": 108
+  },
+  {
+   "date": "2026-11-15",
+   "count": 43
+  },
+  {
+   "date": "2026-11-16",
+   "count": 42
+  },
+  {
+   "date": "2026-11-17",
+   "count": 36
+  },
+  {
+   "date": "2026-11-18",
+   "count": 29
+  },
+  {
+   "date": "2026-11-19",
+   "count": 47
+  },
+  {
+   "date": "2026-11-20",
+   "count": 109
+  },
+  {
+   "date": "2026-11-21",
+   "count": 36
+  },
+  {
+   "date": "2026-11-22",
+   "count": 222
+  },
+  {
+   "date": "2026-11-23",
+   "count": 83
+  },
+  {
+   "date": "2026-11-24",
+   "count": 81
+  },
+  {
+   "date": "2026-11-25",
+   "count": 310
+  },
+  {
+   "date": "2026-11-26",
+   "count": 108
+  },
+  {
+   "date": "2026-11-27",
+   "count": 107
+  },
+  {
+   "date": "2026-11-28",
+   "count": 37
+  },
+  {
+   "date": "2026-11-29",
+   "count": 130
+  },
+  {
+   "date": "2026-11-30",
+   "count": 109
+  },
+  {
+   "date": "2026-12-01",
+   "count": 81
+  },
+  {
+   "date": "2026-12-02",
+   "count": 80
+  },
+  {
+   "date": "2026-12-03",
+   "count": 20
+  },
+  {
+   "date": "2026-12-04",
+   "count": 112
+  },
+  {
+   "date": "2026-12-05",
+   "count": 85
+  },
+  {
+   "date": "2026-12-06",
+   "count": 145
+  },
+  {
+   "date": "2026-12-07",
+   "count": 44
+  },
+  {
+   "date": "2026-12-08",
+   "count": 75
+  },
+  {
+   "date": "2026-12-09",
+   "count": 49
+  },
+  {
+   "date": "2026-12-10",
+   "count": 36
+  },
+  {
+   "date": "2026-12-11",
+   "count": 78
+  },
+  {
+   "date": "2026-12-12",
+   "count": 44
+  },
+  {
+   "date": "2026-12-13",
+   "count": 238
+  },
+  {
+   "date": "2026-12-14",
+   "count": 149
+  },
+  {
+   "date": "2026-12-15",
+   "count": 108
+  },
+  {
+   "date": "2026-12-16",
+   "count": 53
+  }
+ ],
+ "mostTexted": [
+  {
+   "personId": "p1",
+   "sent": 1614,
+   "received": 1749
+  },
+  {
+   "personId": "p2",
+   "sent": 1446,
+   "received": 1278
+  },
+  {
+   "personId": "p3",
+   "sent": 874,
+   "received": 1177
+  },
+  {
+   "personId": "p4",
+   "sent": 874,
+   "received": 807
+  },
+  {
+   "personId": "p5",
+   "sent": 404,
+   "received": 874
+  },
+  {
+   "personId": "p6",
+   "sent": 538,
+   "received": 505
+  },
+  {
+   "personId": "p7",
+   "sent": 370,
+   "received": 471
+  },
+  {
+   "personId": "p8",
+   "sent": 437,
+   "received": 235
+  },
+  {
+   "personId": "p9",
+   "sent": 202,
+   "received": 336
+  },
+  {
+   "personId": "p10",
+   "sent": 202,
+   "received": 168
+  }
+ ],
+ "mostTextedGroups": [
+  {
+   "groupId": "g1",
+   "sent": 2260,
+   "received": 5813
+  },
+  {
+   "groupId": "g2",
+   "sent": 1355,
+   "received": 3017
+  },
+  {
+   "groupId": "g3",
+   "sent": 484,
+   "received": 2207
+  },
+  {
+   "groupId": "g4",
+   "sent": 420,
+   "received": 1261
+  }
+ ],
+ "mostCalled": [
+  {
+   "personId": "p9",
+   "outgoing": 14,
+   "incoming": 21,
+   "minutes": 402
+  },
+  {
+   "personId": "p5",
+   "outgoing": 12,
+   "incoming": 9,
+   "minutes": 188
+  },
+  {
+   "personId": "p1",
+   "outgoing": 10,
+   "incoming": 8,
+   "minutes": 241
+  },
+  {
+   "personId": "p2",
+   "outgoing": 7,
+   "incoming": 6,
+   "minutes": 96
+  },
+  {
+   "personId": "p4",
+   "outgoing": 5,
+   "incoming": 4,
+   "minutes": 71
+  },
+  {
+   "personId": "p7",
+   "outgoing": 3,
+   "incoming": 4,
+   "minutes": 38
+  },
+  {
+   "personId": "p3",
+   "outgoing": 2,
+   "incoming": 3,
+   "minutes": 29
+  },
+  {
+   "personId": "p8",
+   "outgoing": 2,
+   "incoming": 1,
+   "minutes": 12
+  },
+  {
+   "personId": "p10",
+   "outgoing": 1,
+   "incoming": 1,
+   "minutes": 6
+  },
+  {
+   "personId": "p6",
+   "outgoing": 1,
+   "incoming": 0,
+   "minutes": 3
+  }
+ ],
+ "mostFaceTimed": [
+  {
+   "personId": "p2",
+   "videoCalls": 26,
+   "audioCalls": 5,
+   "minutes": 804
+  },
+  {
+   "personId": "p1",
+   "videoCalls": 17,
+   "audioCalls": 8,
+   "minutes": 611
+  },
+  {
+   "personId": "p3",
+   "videoCalls": 9,
+   "audioCalls": 4,
+   "minutes": 287
+  },
+  {
+   "personId": "p9",
+   "videoCalls": 8,
+   "audioCalls": 0,
+   "minutes": 164
+  },
+  {
+   "personId": "p6",
+   "videoCalls": 4,
+   "audioCalls": 3,
+   "minutes": 93
+  },
+  {
+   "personId": "p4",
+   "videoCalls": 3,
+   "audioCalls": 1,
+   "minutes": 58
+  }
+ ],
+ "longestCall": {
+  "personId": "p2",
+  "startedAt": "2026-10-24T21:12",
+  "seconds": 11642,
+  "kind": "facetimeVideo",
+  "outgoing": true
+ },
+ "longestThread": {
+  "personId": "p1",
+  "startedAt": "2026-07-18T18:04",
+  "endedAt": "2026-07-19T01:37",
+  "texts": 318
+ },
+ "firstText": {
+  "personId": "p2",
+  "at": "2026-01-01T00:00",
+  "outgoing": false
+ },
+ "firstCall": {
+  "personId": "p9",
+  "at": "2026-09-05T10:26",
+  "outgoing": false,
+  "kind": "phone"
+ },
+ "twoAmClub": {
+  "theyCall": [
+   {
+    "personId": "p2",
+    "count": 6
+   },
+   {
+    "personId": "p1",
+    "count": 4
+   },
+   {
+    "personId": "p8",
+    "count": 1
+   }
+  ],
+  "youCall": [
+   {
+    "personId": "p2",
+    "count": 5
+   },
+   {
+    "personId": "p3",
+    "count": 2
+   }
+  ],
+  "theyText": [
+   {
+    "personId": "p1",
+    "count": 143
+   },
+   {
+    "personId": "p2",
+    "count": 118
+   },
+   {
+    "personId": "p8",
+    "count": 64
+   },
+   {
+    "personId": "p3",
+    "count": 41
+   },
+   {
+    "personId": "p6",
+    "count": 12
+   }
+  ],
+  "youText": [
+   {
+    "personId": "p1",
+    "count": 131
+   },
+   {
+    "personId": "p2",
+    "count": 126
+   },
+   {
+    "personId": "p8",
+    "count": 39
+   },
+   {
+    "personId": "p3",
+    "count": 22
+   },
+   {
+    "personId": "p6",
+    "count": 9
+   }
+  ]
+ },
+ "replyTimes": {
+  "fastest": [
+   {
+    "personId": "p2",
+    "medianSeconds": 41,
+    "replies": 702
+   },
+   {
+    "personId": "p1",
+    "medianSeconds": 58,
+    "replies": 866
+   },
+   {
+    "personId": "p6",
+    "medianSeconds": 132,
+    "replies": 251
+   },
+   {
+    "personId": "p4",
+    "medianSeconds": 205,
+    "replies": 390
+   },
+   {
+    "personId": "p7",
+    "medianSeconds": 318,
+    "replies": 204
+   }
+  ],
+  "leftOnRead": [
+   {
+    "personId": "p8",
+    "medianSeconds": 30960,
+    "replies": 88
+   },
+   {
+    "personId": "p10",
+    "medianSeconds": 14520,
+    "replies": 61
+   },
+   {
+    "personId": "p5",
+    "medianSeconds": 6240,
+    "replies": 173
+   },
+   {
+    "personId": "p9",
+    "medianSeconds": 2880,
+    "replies": 129
+   },
+   {
+    "personId": "p3",
+    "medianSeconds": 1140,
+    "replies": 407
+   }
+  ]
+ },
+ "streaks": [
+  {
+   "personId": "p1",
+   "days": 87,
+   "from": "2026-05-02",
+   "to": "2026-07-27"
+  },
+  {
+   "personId": "p2",
+   "days": 52,
+   "from": "2026-08-11",
+   "to": "2026-10-01"
+  },
+  {
+   "personId": "p3",
+   "days": 19,
+   "from": "2026-03-06",
+   "to": "2026-03-24"
+  },
+  {
+   "personId": "p4",
+   "days": 14,
+   "from": "2026-06-20",
+   "to": "2026-07-03"
+  },
+  {
+   "personId": "p6",
+   "days": 9,
+   "from": "2026-11-01",
+   "to": "2026-11-09"
+  }
+ ],
+ "tiktokSenders": [
+  {
+   "personId": "p3",
+   "count": 412
+  },
+  {
+   "personId": "p2",
+   "count": 367
+  },
+  {
+   "personId": "me",
+   "count": 298
+  },
+  {
+   "personId": "p7",
+   "count": 154
+  },
+  {
+   "personId": "p1",
+   "count": 96
+  },
+  {
+   "personId": "p6",
+   "count": 71
+  },
+  {
+   "personId": "p5",
+   "count": 33
+  },
+  {
+   "personId": "p4",
+   "count": 18
+  },
+  {
+   "personId": "p10",
+   "count": 7
+  },
+  {
+   "personId": "p9",
+   "count": 2
+  }
+ ],
+ "funnyByGroup": [
+  {
+   "groupId": "g1",
+   "people": [
+    {
+     "personId": "p4",
+     "texts": 1292,
+     "funnyReactions": 115,
+     "laughReplies": 67,
+     "funnyPerText": 0.089,
+     "combinedScore": 182.0
+    },
+    {
+     "personId": "p1",
+     "texts": 2099,
+     "funnyReactions": 109,
+     "laughReplies": 71,
+     "funnyPerText": 0.0519,
+     "combinedScore": 180.0
+    },
+    {
+     "personId": "me",
+     "texts": 2260,
+     "funnyReactions": 93,
+     "laughReplies": 68,
+     "funnyPerText": 0.0412,
+     "combinedScore": 161.0
+    },
+    {
+     "personId": "p2",
+     "texts": 1776,
+     "funnyReactions": 67,
+     "laughReplies": 73,
+     "funnyPerText": 0.0377,
+     "combinedScore": 140.0
+    },
+    {
+     "personId": "p7",
+     "texts": 646,
+     "funnyReactions": 20,
+     "laughReplies": 39,
+     "funnyPerText": 0.031,
+     "combinedScore": 59.0
+    }
+   ]
+  },
+  {
+   "groupId": "g2",
+   "people": [
+    {
+     "personId": "p3",
+     "texts": 1049,
+     "funnyReactions": 74,
+     "laughReplies": 50,
+     "funnyPerText": 0.0705,
+     "combinedScore": 124.0
+    },
+    {
+     "personId": "p2",
+     "texts": 1487,
+     "funnyReactions": 57,
+     "laughReplies": 61,
+     "funnyPerText": 0.0383,
+     "combinedScore": 118.0
+    },
+    {
+     "personId": "me",
+     "texts": 1355,
+     "funnyReactions": 56,
+     "laughReplies": 41,
+     "funnyPerText": 0.0413,
+     "combinedScore": 97.0
+    },
+    {
+     "personId": "p6",
+     "texts": 481,
+     "funnyReactions": 31,
+     "laughReplies": 10,
+     "funnyPerText": 0.0644,
+     "combinedScore": 41.0
+    }
+   ]
+  },
+  {
+   "groupId": "g3",
+   "people": [
+    {
+     "personId": "p9",
+     "texts": 1211,
+     "funnyReactions": 33,
+     "laughReplies": 23,
+     "funnyPerText": 0.0273,
+     "combinedScore": 56.0
+    },
+    {
+     "personId": "p5",
+     "texts": 996,
+     "funnyReactions": 22,
+     "laughReplies": 15,
+     "funnyPerText": 0.0221,
+     "combinedScore": 37.0
+    },
+    {
+     "personId": "me",
+     "texts": 484,
+     "funnyReactions": 20,
+     "laughReplies": 15,
+     "funnyPerText": 0.0413,
+     "combinedScore": 35.0
+    }
+   ]
+  },
+  {
+   "groupId": "g4",
+   "people": [
+    {
+     "personId": "p8",
+     "texts": 252,
+     "funnyReactions": 28,
+     "laughReplies": 11,
+     "funnyPerText": 0.1111,
+     "combinedScore": 39.0
+    },
+    {
+     "personId": "p1",
+     "texts": 505,
+     "funnyReactions": 26,
+     "laughReplies": 17,
+     "funnyPerText": 0.0515,
+     "combinedScore": 43.0
+    },
+    {
+     "personId": "p3",
+     "texts": 336,
+     "funnyReactions": 24,
+     "laughReplies": 16,
+     "funnyPerText": 0.0714,
+     "combinedScore": 40.0
+    },
+    {
+     "personId": "me",
+     "texts": 420,
+     "funnyReactions": 17,
+     "laughReplies": 13,
+     "funnyPerText": 0.0405,
+     "combinedScore": 30.0
+    },
+    {
+     "personId": "p10",
+     "texts": 168,
+     "funnyReactions": 6,
+     "laughReplies": 5,
+     "funnyPerText": null,
+     "combinedScore": 11.0
+    }
+   ]
+  }
+ ],
+ "funniestMessage": {
+  "text": "update: the raccoon has accepted the job offer",
+  "personId": "p4",
+  "groupId": "g1",
+  "sentAt": "2026-07-18T22:47",
+  "funnyReactions": 4
+ },
+ "textingStyle": {
+  "textsSentPerDay": 34.7,
+  "groupChatShare": 0.372,
+  "lateNightShare": 0.031,
+  "weekendShare": 0.34,
+  "busiestHour": 21,
+  "medianReplySeconds": 94,
+  "laughWordsPer100Texts": 11.8,
+  "reactionsGiven": 2140,
+  "funnyReactionsReceived": 243
+ }
+}
