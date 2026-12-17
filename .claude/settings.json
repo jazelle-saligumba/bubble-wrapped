@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./data/**)",
+      "Read(./**/*.db)",
+      "Read(./**/*.db-wal)",
+      "Read(./**/*.storedata)",
+      "Read(./**/*.vcf)",
+      "Read(./**/bubble_stats.json)"
+    ]
+  }
+}

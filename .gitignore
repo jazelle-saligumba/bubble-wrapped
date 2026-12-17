@@ -4,3 +4,11 @@ data/
 *.db-shm
 *.storedata
 *.vcf
+.DS_Store
+anaconda_projects/
+*.ipynb
+.ipynb_checkpoints/
+.DS_Store
+anaconda_projects/
+*.ipynb
+.ipynb_checkpoints/
