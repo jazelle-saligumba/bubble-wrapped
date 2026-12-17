@@ -22,8 +22,23 @@ def daily_texts(data: Data) -> list[dict]:
 
 
 def year_overview(data: Data) -> dict:
-    """Slide 3. Jazelle's first metric: see "yearOverview" in schema.md.
+    """Slide 5. Return the totals for texts and calls."""
+    if not data.texts:
+        return []
+    total = len(data.texts)
+    sent = sum(text.from_me for text in data.texts)
+    received = total - sent
+    green = sum(text.is_green for text in data.texts)
+    blue = total - green
 
-    Useful: text.from_me, text.is_green, call.connected, call.seconds
-    """
-    raise NotImplementedError
+    connected = [call for call in data.calls if call.connected]
+    total_seconds = sum(call.seconds for call in connected)
+    minutes = round(total_seconds / 60)
+    count = len(connected)
+
+    print(total, sent, received)
+
+    return {
+        "texts": {"total": total, "sent": sent, "received": received, "blue": blue, "green": green},
+        "calls": {"count": count, "minutes": minutes},
+    }

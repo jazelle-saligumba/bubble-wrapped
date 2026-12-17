@@ -12,7 +12,6 @@ def test_daily_texts(data, sample):
     assert len(rows) == 350  # Jan 1 to Dec 16, quiet days included
 
 
-@pytest.mark.skip(reason="Jazelle's turn: write year_overview, then delete this line")
 def test_year_overview(data, sample):
     assert year_overview(data) == {
         "texts": sample.chat_answers["totals"],
