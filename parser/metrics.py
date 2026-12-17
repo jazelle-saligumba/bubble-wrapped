@@ -23,8 +23,6 @@ def daily_texts(data: Data) -> list[dict]:
 
 def year_overview(data: Data) -> dict:
     """Slide 5. Return the totals for texts and calls."""
-    if not data.texts:
-        return []
     total = len(data.texts)
     sent = sum(text.from_me for text in data.texts)
     received = total - sent
@@ -35,10 +33,23 @@ def year_overview(data: Data) -> dict:
     total_seconds = sum(call.seconds for call in connected)
     minutes = round(total_seconds / 60)
     count = len(connected)
-
-    print(total, sent, received)
-
     return {
         "texts": {"total": total, "sent": sent, "received": received, "blue": blue, "green": green},
         "calls": {"count": count, "minutes": minutes},
     }
+
+def most_texted(data: Data) -> list[dict]:
+    sent = Counter()
+    received = Counter()
+    for text in data.texts:
+        if not text.person:          # skip group chats and anything with no other person
+            continue
+        if text.from_me:
+            sent[text.person] += 1
+        else:
+            received[text.person] += 1
+    people = set(sent) | set(received)
+    rows = [{"personId": p, "sent": sent[p], "received": received[p]} for p in people]
+    # sort: biggest total (sent + received) first, ties by personId
+    rows.sort(key=lambda row: (-(row["sent"] + row["received"]), row["personId"]))
+    return rows[:10]
